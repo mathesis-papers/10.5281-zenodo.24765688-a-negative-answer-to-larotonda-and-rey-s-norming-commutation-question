@@ -1,0 +1,4 @@
+Exact rational checks: dimensions 2 through 8, 33 steps k/8 with -16 <= k <= 16.
+The commutator-line Gram matrix and the double-commutator radius agree with the formulas.
+The tested steps agree with strict increase off zero and with the stated flat interval, respectively.
+Both squared Frobenius-radius identities and the flat-interval tests hold for the dense real skew-symmetric generators tested.

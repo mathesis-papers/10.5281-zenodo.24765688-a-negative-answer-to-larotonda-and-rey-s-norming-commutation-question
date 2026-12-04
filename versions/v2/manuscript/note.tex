@@ -1,0 +1,119 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A negative answer to Larotonda and Rey's norming-commutation question},
+  pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Ad-invariant norms; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A negative answer to Larotonda and Rey's norming-commutation question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{2 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Larotonda and Rey's Problem~3.13 (arXiv:2302.05957v1, \S3.3, p.~26) in the negative: in each dimension \(n\ge2\), a conjugation-invariant, rank-one-normalized norm has a point with a unique scalar norming matrix but increases at every nonzero step along a commutator line. A Frobenius-norm variant gives the same conclusion for every noncommuting direction at every point on the boundary of a fixed-trace section of a norm ball. It also gives strict increase at every positive step in the negative double-commutator direction.
+\end{abstract}
+
+\section{The question}
+Write \(\mathfrak u(n)=\{Y\in M_n(\mathbb C):Y^*=-Y\}\), a real vector space, and \([X,V]=XV-VX\). A matrix \(N\in\mathfrak u(n)\) is norming for a nonzero \(V\) in a norm \(G\) if the real functional \(\varphi_N(Y)=-\operatorname{tr}(NY)\) has dual norm one and \(\varphi_N(V)=G(V)\). If \(P_j\) are the orthogonal projections onto the distinct eigenspaces of \(V\), write \(X_C=\sum_{j\ne k}P_jXP_k\).
+
+By \cite[Theorem~3.11]{source}, \(G(V+[X,V])=G(V)\) exactly when some norming matrix \emph{at the endpoint} commutes with \(X_C\). In that case every norming matrix at \(V\) also commutes with \(X_C\). Problem~3.13 asks whether this starting-point condition alone gives \(G(V+s[X,V])=G(V)\) for all \(|s|<\delta\) for some \(\delta>0\).
+
+\section{An invariant norm with no flat commutator segment}
+For \(Y\in\mathfrak u(n)\), put \(c(Y)=\operatorname{tr}(Y)/n\) and \(r(Y)=\|Y-c(Y)I_n\|_{\rm op}\), with the Euclidean operator norm. Define
+\begin{equation}\label{eq:norm}
+ F(Y)=\max_{0\le q\le1}\frac{(1-q^2)|c(Y)|+2q\,r(Y)}{1+q+q^2},
+ \qquad G(Y)=\frac{F(Y)}{F(iE_{11})},
+\end{equation}
+where \(E_{11}\) is the projection onto the first coordinate. Let \(V=iI_n+\tfrac12\operatorname{diag}(i,-i,0,\ldots,0)\) and let \(X\) vanish outside its leading \(2\times2\) block \(\bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)\).
+
+\begin{theorem}\label{thm:main}
+For every \(n\ge2\), \(G\) is an absolutely homogeneous, conjugation-invariant norm with \(G(iP)=1\) for every rank-one orthogonal projection \(P\). The unique norming matrix for \(V\) is scalar, so it commutes with \(X_C\). Nevertheless \(G(V+s[X,V])>G(V)\) for every real \(s\ne0\).
+\end{theorem}
+
+\begin{proof}
+The maximum in \eqref{eq:norm} exists by continuity in \(q\) and is a seminorm because each term is a nonnegative combination of the seminorms \(|c|\) and \(r\). Its endpoint values bound it below by \(|c(Y)|\) and \(2r(Y)/3\), so it is a norm. Both seminorms are conjugation-invariant, and all rank-one projections are unitarily conjugate to \(E_{11}\). Thus \(G(iP)=1\) as required.
+
+For any \(Y\) with \(c(Y)=i\), the expression in the maximum minus one is
+\begin{equation}\label{eq:excess}
+ \frac{q(2r(Y)-1)-2q^2}{1+q+q^2}.
+\end{equation}
+The expression vanishes at \(q=0\) and is positive for some small positive \(q\) exactly when \(r(Y)>1/2\). Thus \(F(Y)=1\) if and only if \(r(Y)\le1/2\) on this trace slice; in particular \(F(V)=1\).
+
+If \(W\in\mathfrak u(n)\) is traceless and \(h\in\mathbb R\), then \(r(V+hW)\le1/2+|h|\|W\|_{\rm op}\). With \(t=|h|\|W\|_{\rm op}\), the numerator in \eqref{eq:excess} is at most \(2qt-2q^2\le t^2/2\) by completing the square. If the numerator is positive, dividing by the denominator can only decrease it. Hence
+\[
+ 1\le F(V+hW)\le 1+\tfrac12 h^2\|W\|_{\rm op}^2.
+\]
+Every functional \(\varphi\) norming \(V\) for \(F\) satisfies \(1+h\varphi(W)=\varphi(V+hW)\le F(V+hW)\). Taking positive and negative \(h\) tending to zero gives \(\varphi(W)=0\). Since \(V\) differs from \(iI_n\) by a traceless matrix, \(\varphi(iI_n)=1\), so \(\varphi(Y)=-i\,c(Y)\) for all \(Y\). Conversely this real functional is bounded in absolute value by \(F\) and attains \(F(V)\), so it is norming. Its representing matrix is \(iI_n/n\): the pairing is nondegenerate since \(-\operatorname{tr}(N^2)=\operatorname{tr}(N^*N)>0\) when \(N\ne0\). Dividing both the norm and its norming functional by \(F(iE_{11})\) gives the unique norming matrix for \(G\), still scalar.
+
+The commutator \([X,V]\) vanishes off the leading block and equals \(\bigl(\begin{smallmatrix}0&-i\\-i&0\end{smallmatrix}\bigr)\) on it. Thus \(c(V+s[X,V])=i\), and the leading block of the traceless part is
+\[
+ i\begin{pmatrix}1/2&-s\\-s&-1/2\end{pmatrix}.
+\]
+Its adjoint times itself is \((1/4+s^2)I_2\), and all other blocks vanish. The radius is therefore \(\sqrt{1/4+s^2}\), strictly greater than \(1/2\) for \(s\ne0\). Equation~\eqref{eq:excess} gives the strict inequality for \(F\), and positive rescaling gives it for \(G\).
+\end{proof}
+
+\begin{corollary}\label{cor:double}
+For the same \(G,V,X\), the negative double-commutator line \(V-s[X,[X,V]]\) has the same norm as \(V\) exactly for \(-1/2\le s\le0\), and strictly greater norm otherwise. In particular the starting-point commutation condition does not force two-sided local flatness for this direction either.
+\end{corollary}
+\begin{proof}
+The matrix \(-[X,[X,V]]\) is \(2\operatorname{diag}(i,-i,0,\ldots,0)\). Along this line the trace coordinate is still \(i\) and the radius is \(|1/2+2s|\). Apply \eqref{eq:excess}.
+\end{proof}
+
+In dimension one every commutator vanishes. For the Hermitian setting of \cite[Remark~3.14]{source}, use \(H\mapsto G(iH)\) at \(-iV\) with \(X\) unchanged. Multiplication by \(i\) preserves the spectral projections and intertwines \([X,\cdot]\); the scalar normer and both line comparisons carry over. The endpoint criterion of Theorem~3.11 and the special-norm cases of Corollary~3.12 are unaffected.
+
+\newpage
+\section{A boundary family with every noncommuting direction}
+Let \(\langle A,B\rangle_F=\operatorname{Re}\operatorname{tr}(A^*B)\) and \(\|A\|_F^2=\langle A,A\rangle_F\). Replace \(r(Y)\) in \eqref{eq:norm} by \(r_F(Y)=\|Y-c(Y)I_n\|_F\), and call the resulting norms \(F_F\) and \(G_F\), before and after rank-one normalization.
+
+\begin{corollary}\label{cor:frobenius}
+Let \(n\ge2\), \(V,X\in\mathfrak u(n)\), \(c(V)=i\), and \(r_F(V)=1/2\). The norm \(G_F\) has a unique scalar norming matrix at \(V\). If \(B=[X,V]\ne0\) and \(C=[X,B]\), then \(G_F(V+sB)>G_F(V)\) for all real \(s\ne0\). On the line \(V-tC\), equality with \(G_F(V)\) holds exactly for \(-2\|B\|_F^2/\|C\|_F^2\le t\le0\).
+\end{corollary}
+
+\begin{proof}
+The norm argument and the estimate in the proof of Theorem~\ref{thm:main} use only the triangle inequality and unitary invariance of the radius norm, so apply with the Frobenius norm as well. On \(c=i\), equality with \(F_F(V)=1\) occurs exactly at radius at most \(1/2\). For \(D=V-iI_n\), cyclicity of trace and \(X^*=-X\) give
+\(\langle [X,A],H\rangle_F=-\langle A,[X,H]\rangle_F\).
+Thus \(\langle D,B\rangle_F=0\) and \(\langle D,C\rangle_F=-\|B\|_F^2\), which also shows that \(C\ne0\). Both commutators have trace zero, so
+\[
+  r_F(V+sB)^2=\tfrac14+s^2\|B\|_F^2,\qquad
+  r_F(V-tC)^2=\tfrac14+2t\|B\|_F^2+t^2\|C\|_F^2.
+\]
+Comparing these expressions to \(1/4\) gives the two claims.
+\end{proof}
+
+The map \(H\mapsto iH\) also gives the Hermitian form of Corollary~\ref{cor:frobenius}: it preserves Frobenius lengths and intertwines the commutators with \(X\).
+
+\section{Formal statements and written extensions}
+The declaration \texttt{result} in the
+\href{https://github.com/the-omega-institute/trureturing/blob/39a0505470ea889dd9d4301ad60cd9506a5e8b58/D5/S3/HilbertOperators/LarotondaReyNormingFlatnessRefutation.lean#L473}{Lean source}
+proves the negation of the unnormalized ambient-matrix implication, using the two-dimensional operator-norm witness. Rank-one normalization, the extension to all dimensions, the negative double-commutator interval, and the Frobenius-norm family are covered by the written proofs.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{source} G. Larotonda and I. Rey,
+\emph{Weakly invariant norms: Geometry of spheres in the space of skew-Hermitian matrices},
+Linear Algebra Appl. \textbf{678} (2023), 136--168.
+\href{https://doi.org/10.1016/j.laa.2023.08.023}{doi:10.1016/j.laa.2023.08.023};
+\href{https://arxiv.org/abs/2302.05957v1}{arXiv:2302.05957v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

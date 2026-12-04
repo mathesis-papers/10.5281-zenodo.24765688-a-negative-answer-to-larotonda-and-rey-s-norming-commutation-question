@@ -1,0 +1,23 @@
+{
+  "id": "larotonda-rey-problem-3-13",
+  "revision": 2,
+  "problem_ids": [
+    "larotonda-rey-problem-3-13"
+  ],
+  "topic": "Whether commutation of all norming matrices at the starting point forces local constancy of an Ad-invariant norm along a commutator line",
+  "title": "A negative answer to Larotonda and Rey's norming-commutation question",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Larotonda and Rey's Problem 3.13 (arXiv:2302.05957v1, §3.3, p. 26) in the negative: in each dimension n ≥ 2, a conjugation-invariant, rank-one-normalized norm has a point with a unique scalar norming matrix but increases at every nonzero step along a commutator line. A Frobenius-norm variant gives the same conclusion for every noncommuting direction at every point on the boundary of a fixed-trace section of a norm ball. It also gives strict increase at every positive step in the negative double-commutator direction.",
+  "summary": "Lean proves the negation of the unnormalized ambient-matrix implication in dimension two. Written proofs cover rank-one normalization, the all-dimensional operator-norm example and its double-commutator interval, and the Frobenius-norm boundary family.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/39a0505470ea889dd9d4301ad60cd9506a5e8b58/D5/S3/HilbertOperators/LarotondaReyNormingFlatnessRefutation.lean#L473"
+}
