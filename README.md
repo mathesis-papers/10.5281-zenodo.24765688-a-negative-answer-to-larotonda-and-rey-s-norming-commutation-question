@@ -5,13 +5,15 @@
 We answer Larotonda and Rey's Problem 3.13 (arXiv:2302.05957v1, §3.3, p. 26) in the negative: in each dimension n ≥ 2, a conjugation-invariant, rank-one-normalized norm has a point with a unique scalar norming matrix but increases at every nonzero step along a commutator line. A Frobenius-norm variant gives the same conclusion for every noncommuting direction at every point on the boundary of a fixed-trace section of a norm ball. It also gives strict increase at every positive step in the negative double-commutator direction.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24765689](https://doi.org/10.5281/zenodo.24765689)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24765688](https://doi.org/10.5281/zenodo.24765688)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [larotonda-rey-problem-3-13](https://mathesis-omega-research.apps.chrono-ai.fun/papers/larotonda-rey-problem-3-13?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A negative answer to Larotonda and Rey's norming-commutation question. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/larotonda-rey-problem-3-13?version=2
+Haobo Ma, Wenlin Zhang (2026). A negative answer to Larotonda and Rey's norming-commutation question. Mathesis, version 2. https://doi.org/10.5281/zenodo.24765689
 
 ## Statement progress
 
